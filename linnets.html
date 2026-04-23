@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Secret Unlock</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .box {
+    text-align: center;
+  }
+
+  input {
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+  }
+
+  .message {
+    margin-top: 20px;
+    white-space: pre-line;
+    display: none;
+    font-size: 18px;
+  }
+</style>
+</head>
+<body>
+
+<div class="box">
+  <input id="code" type="text" placeholder="Enter code...">
+  <div id="msg" class="message"></div>
+</div>
+
+<script>
+  const input = document.getElementById("code");
+  const msg = document.getElementById("msg");
+
+  input.addEventListener("input", () => {
+    if (input.value === "ROMANW") {
+      msg.style.display = "block";
+      msg.textContent =
+`GG
+
+---------
+
+You earned
+
+BEHINDTHEMAKING for Avalanche TV – Early access to scripts and storyboards and recordings`;
+    } else {
+      msg.style.display = "none";
+      msg.textContent = "";
+    }
+  });
+</script>
+
+</body>
+</html>
