@@ -12,6 +12,7 @@
     justify-content: center;
     align-items: center;
     height: 100vh;
+    margin: 0;
   }
 
   .box {
@@ -24,6 +25,8 @@
     border-radius: 8px;
     border: none;
     outline: none;
+    background: #222;
+    color: white;
   }
 
   .message {
@@ -31,6 +34,7 @@
     white-space: pre-line;
     display: none;
     font-size: 18px;
+    line-height: 1.5;
   }
 </style>
 </head>
@@ -46,9 +50,11 @@
   const msg = document.getElementById("msg");
 
   input.addEventListener("input", () => {
-    if (input.value === "ROMANW") {
+    const val = input.value;
+
+    if (val === "ROMANW") {
       msg.style.display = "block";
-      msg.textContent =
+      msg.textContent = 
 `GG
 
 ---------
@@ -56,12 +62,12 @@
 You earned
 
 BEHINDTHEMAKING for Avalanche TV – Early access to scripts and storyboards and recordings`;
-    } else {
-          if (input.value === "y0u4434n") {
+    } 
+    else if (val === "y0u4434n") {
       msg.style.display = "block";
-      msg.textContent =
-`Final code: 1d10+!`;
-          } else {
+      msg.textContent = "the final code is 1d10+!";
+    } 
+    else {
       msg.style.display = "none";
       msg.textContent = "";
     }
